@@ -1,0 +1,4 @@
+# What is Jupiter's Bounty?
+Set on a station orbiting Jupiter, this Godot 4-based resource management game, tasks you with harvesting its diverse resources. <br>
+Your station is a critical hub, balancing resource extraction and station upkeep in the face of Jupiter's harsh conditions. In addition, three distinct factions—corporate, scientific, and rogue traders—visit your station, each offering unique opportunities and challenges. You must navigate their demands, trade resources, and maintain the station's integrity while managing crew morale and technology upgrades.<br>
+Strategic decisions shape your station’s future as you harness Jupiter's Bounty.
